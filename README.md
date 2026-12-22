@@ -1,2 +1,3 @@
 # pragati-first-repo
-This ise my first repository
+This is my first repository
+<br> Author-Pragati Waykule
